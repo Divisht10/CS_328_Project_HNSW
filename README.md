@@ -27,7 +27,7 @@ to improve Recall@k while controlling latency, build time, and memory footprint.
 11. Final report summary generation
 
 ## Repository Structure
-
+```text
 project/
 ├── artifacts/
 │   ├── synthetic/
@@ -54,7 +54,7 @@ project/
 ├── plots/
 ├── main.py
 └── requirements.txt
-
+```
 ## Setup
 
 ### Option A: venv
